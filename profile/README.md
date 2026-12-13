@@ -53,9 +53,8 @@ long experience in formal IT standardization to open-source projects:
   input methods.
 - **Communication standards**: collaboration with the
   [Telecommunication Technology Committee (TTC)](https://www.ttc.or.jp/) in Japan.
-- **Schema standardization in open source**: we contribute to
-  [LinkML](https://linkml.io/) ([GitHub](https://github.com/linkml)), an
-  open data modeling language for defining interoperable schemas.
+- **Data modeling and schemas**: design of interoperable data models and
+  schemas, drawing on experience in government data model standardization.
 
 We can help you take part in standards work, align your data models and schemas
 with existing standards, and connect open-source projects with formal
@@ -66,23 +65,66 @@ Training in OpenStreetMap mapping, GIS and open-data use. We offer one-off
 lectures and seminars, educational materials, and full multi-session courses.
 Pricing is set per proposal.
 
-## Our roots in open source
+## About our representative
 
 ILOHA OpenLab grew out of the long-term community work of our representative,
-[Hiroshi Miura](https://github.com/miurahr). He is project lead of
-OmegaT, Executive Director of
-OpenStreetMap Foundation Japan, and the author of projects such as
-[py7zr](https://github.com/miurahr/py7zr),
-[aqtinstall](https://github.com/miurahr/aqtinstall) and
-[pykakasi](https://github.com/miurahr/pykakasi).
-He also has long experience as an IT standardization specialist in ISO/IEC JTC 1
-and JIS, and works with TTC on communication standards.
+**Hiroshi Miura** (三浦 広志). He specializes in supporting OSS ecosystems,
+translation tools, geospatial information systems, Python libraries, and IT
+standardization.
 
-In the public sector, he serves as a **Data Architect** at Japan's
-[Digital Agency](https://www.digital.go.jp/en). There he promotes the
-standardization of government data models and Open Data, and he leads the
-agency's **OSPO** (Open Source Program Office).
-His [activities page](https://iloha-openlab.com/en/activities/) has more.
+[GitHub](https://github.com/miurahr) ·
+[Codeberg](https://codeberg.org/miurahr) ·
+[LinkedIn](https://www.linkedin.com/in/miurahr/) ·
+[Mastodon](https://en.osm.town/@miurahr) ·
+[Liberapay](https://liberapay.com/miurahr) ·
+[Full profile](https://iloha-openlab.com/en/activities/)
+
+### Public sector, community & education
+
+| Organization | Role | Period |
+|---|---|---|
+| [Digital Agency](https://www.digital.go.jp/en), Japan | Data Architect (government data model standardization and Open Data); OSPO lead | |
+| OmegaT Project | Project Lead & Core Contributor | 2016 – (Lead since 2023) |
+| OpenStreetMap Foundation Japan | Executive Director | 2010 – |
+| Aoyama Gakuin University, School of Global Studies and Collaboration | Part-time Lecturer (open source & geospatial information) | 2026 – |
+| WeeklyOSM | Editor / Translator (English–Japanese) | |
+| Kobe Institute of Computing | Adjunct Professor (operating systems & OSS) | 2005 – 2008 |
+
+He also has long experience as an IT standardization specialist in ISO/IEC JTC 1
+and JIS (Linux, ODF and input methods), and works with TTC on communication
+standards.
+
+### Open-source projects he created and maintains
+
+| Project | Description |
+|---|---|
+| [py7zr](https://github.com/miurahr/py7zr) | Pure-Python 7-zip archive library (LZMA2, Zstandard, PPMd, …) |
+| [aqtinstall](https://github.com/miurahr/aqtinstall) | Unofficial cross-platform Qt CLI installer, optimized for CI |
+| [pykakasi](https://github.com/miurahr/pykakasi) | Converts Japanese text (Kanji/Kana) to Romaji |
+| [unihandecode](https://github.com/miurahr/unihandecode) | Multilingual Unicode-to-ASCII transliteration |
+| [pyppmd](https://github.com/miurahr/pyppmd) | PPM (Prediction by Partial Matching) compression for Python |
+| [inflate64](https://github.com/miurahr/inflate64) | Enhanced Deflate (Deflate64) for Python |
+| [omegat-textra-plugin](https://github.com/miurahr/omegat-textra-plugin) | NICT TexTra machine translation plugin for OmegaT |
+| [gradle-omegat-plugin](https://codeberg.org/miurahr/gradle-omegat-plugin) | Integrates OmegaT translation into Gradle builds |
+
+He has also contributed to hundreds of open-source projects, including the Linux
+kernel, OmegaT, GDAL, OpenStreetMap editors (JOSM and others) and LibreOffice.
+
+### Awards
+
+- 🏆 **Chairman's Award, Information Promotion Month Promotion Council** (2011):
+  for the earthquake disaster support platform *sinsai.info*.
+- 🏆 **Japan Cartographers Association Special Award** (2018): awarded to OSMFJ
+  for citizen-participatory mapping with OpenStreetMap.
+- 🏆 **Financial Use Case Working Group Contribution Award, IOWN Global Forum** (2025):
+  for working group coordination and co-authoring the joint white paper with MUFG.
+
+### Books & translations
+
+- *Infrastructure Design Patterns: 127 Design Methods for Stable Operation*
+  (Gihyo, 2014): co-author
+- *Understanding the Linux Kernel*, 1st edition, Japanese translation
+  (O'Reilly Japan, 2001): co-translator
 
 ## Get in touch
 
@@ -105,14 +147,23 @@ Open SourceおよびOpen Dataの持続可能なエコシステムを支えます
 
 - OmegaT 関連製品(プレミアム DeepL コネクタ等)の開発・販売
 - 翻訳支援・地理空間情報システムの導入支援・コンサルティング
-- 標準化支援とデータモデリング(ISO/IEC JTC 1・JIS・TTC での経験を活かした標準化活動の支援、[LinkML](https://linkml.io/) によるスキーマ標準化への貢献)
+- 標準化支援とデータモデリング(ISO/IEC JTC 1・JIS・TTC での経験を活かした標準化活動の支援、相互運用可能なデータモデル・スキーマの設計)
 - OpenStreetMap / GIS に関する教育・研修
 
 **代表者について**
 
-代表の三浦広志は、[デジタル庁](https://www.digital.go.jp/)のデータアーキテクトとして
-政府のデータモデル標準化とオープンデータの推進に取り組み、OSPO(Open Source Program
-Office)のリードも務めています。
+代表の三浦広志は、ILOHAオープンラボの母体となった長年のコミュニティ活動を続けています。
+
+- [デジタル庁](https://www.digital.go.jp/) データアーキテクト(政府データモデル標準化・オープンデータ推進)、OSPO リード
+- OmegaT プロジェクト リード(2023年–)・コアコントリビューター(2016年–)
+- 一般社団法人 OpenStreetMap Foundation Japan 代表理事(2010年–)
+- 青山学院大学 地球社会共生学部 非常勤講師(2026年–)
+- ISO/IEC JTC 1・JIS における IT 標準化、TTC での通信標準化への協力
+- py7zr、aqtinstall、pykakasi などの OSS の作者・メンテナー
+- 受賞: 情報化月間推進会議 議長賞(2011年)、日本地図学会特別賞(2018年)、IOWN グローバルフォーラム Financial Use Case WG 貢献表彰(2025年)
+- 著書・翻訳: 『インフラデザインパターン』(技術評論社、2014年、共著)、『詳解Linuxカーネル 第1版』(オライリー・ジャパン、2001年、共訳)
+
+詳しくは [代表の活動紹介](https://iloha-openlab.com/ja/activities/) をご覧ください。
 
 詳しくは [公式サイト](https://iloha-openlab.com/ja/) をご覧ください。
 お問い合わせ: [contact@iloha-openlab.com](mailto:contact@iloha-openlab.com)
