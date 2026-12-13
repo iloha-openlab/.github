@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title">
+  <title id="title">ILOHA OpenLab LLC — Engineering Open Ecosystems</title>
+  <defs>
+    <!-- Mid-depth teal-to-indigo gradient: stands apart from both the light
+         (#ffffff) and dark (#0d1117) GitHub page backgrounds. -->
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#065f46"/>
+      <stop offset="0.55" stop-color="#0f5964"/>
+      <stop offset="1" stop-color="#1e3a6e"/>
+    </linearGradient>
+    <clipPath id="card">
+      <rect width="1200" height="300" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+
+    <!-- Decorative open hexagons, echoing the logo mark -->
+    <g fill="none" stroke="#a7f3d0" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 1130 40 V 160 L 1025 220 L 920 160 V 40" stroke-width="16" opacity="0.10"/>
+      <path d="M 1190 170 V 260 L 1110 306 L 1030 260 V 170" stroke-width="12" opacity="0.08"/>
+      <path d="M 900 -20 V 50 L 840 85 L 780 50 V -20" stroke-width="10" opacity="0.07"/>
+    </g>
+  </g>
+
+  <!-- Off-white tile behind the original logo mark (colors unchanged) -->
+  <rect x="60" y="50" width="200" height="200" rx="28" fill="#f8fafc"/>
+  <g transform="translate(40, 13)">
+    <path d="M 190 80 V 160 L 120 200 L 50 160 V 80"
+          fill="none" stroke="#0f172a" stroke-width="18"
+          stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 160 100 L 120 75 L 80 100 V 140 L 120 165"
+          fill="none" stroke="#10b981" stroke-width="14"
+          stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="120" cy="120" r="12" fill="#10b981"/>
+  </g>
+
+  <!-- Wordmark and tagline in off-white for contrast on the gradient -->
+  <text x="305" y="155" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"
+        font-weight="800" font-size="72" fill="#f8fafc">ILOHA <tspan font-weight="400">OpenLab LLC</tspan></text>
+  <text x="308" y="212" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"
+        font-weight="500" font-size="30" letter-spacing="1" fill="#a7f3d0">Engineering Open Ecosystems</text>
+</svg>

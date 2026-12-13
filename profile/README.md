@@ -1,10 +1,8 @@
 <p align="center">
   <a href="https://iloha-openlab.com/">
-    <img src="https://iloha-openlab.com/images/logo-horizontal.svg" alt="ILOHA OpenLab LLC" width="360">
+    <img src="https://raw.githubusercontent.com/iloha-openlab/.github/main/profile/assets/header.svg" alt="ILOHA OpenLab LLC — Engineering Open Ecosystems" width="830">
   </a>
 </p>
-
-<h3 align="center">Engineering Open Ecosystems</h3>
 
 <p align="center">
   <a href="https://iloha-openlab.com/en/">Website</a> ·
